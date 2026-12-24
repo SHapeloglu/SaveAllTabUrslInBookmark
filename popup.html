@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Sekmeleri Kaydet</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { width: 280px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; }
+    label { display: block; margin-bottom: 6px; font-weight: 600; }
+    input, button { width: 100%; box-sizing: border-box; padding: 8px; font: inherit; border-radius: 6px; }
+    input { border: 1px solid #888; }
+    button { margin-top: 10px; border: 0; background: #1a73e8; color: #fff; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: default; }
+    #status { margin: 10px 0 0; overflow-wrap: anywhere; }
+    #status:empty { display: none; }
+  </style>
+</head>
+<body>
+  <form id="form">
+    <label for="name">Yer imi klasörünün adı</label>
+    <input id="name" type="text" autocomplete="off" required autofocus>
+    <button id="save" type="submit">Kaydet</button>
+  </form>
+  <p id="status" role="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>
