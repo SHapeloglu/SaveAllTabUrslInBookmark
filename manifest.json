@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Sekmeleri Yer İmlerine Kaydet",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Açık olan tüm sekmeleri, adını sizin belirlediğiniz bir yer imi klasörüne kaydeder.",
   "permissions": ["tabs", "bookmarks"],
   "action": {
